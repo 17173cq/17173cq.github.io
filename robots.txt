@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /style.css
+
+Sitemap: https://17173cq.github.io/sitemap.xml
